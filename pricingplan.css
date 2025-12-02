@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: rgb(0, 0, 0);
+  color: white;
+}
+
+header{
+    /* text-align: center; */
+    padding: 40px 20px;
+    color: rgb(249, 115, 22);
+}
+
+header p {
+  color: rgb(209, 213, 219);
+  max-width: 900px;
+  line-height: 1.6;
+}
+
+.main{ 
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.box{
+    position: relative;
+    width: 400px;
+    min-height: 450px;
+    padding: 30px 25px;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(235, 231, 231, 0.5);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+.specification{
+    position: relative;
+    z-index: 2;
+}
+
+.specification p, .specification li {
+  color: rgb(229, 231, 235);
+  line-height: 1.5;
+}
+
+.specification ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.specification h2:last-of-type {
+  color: rgb(255, 255, 255);
+  margin-top: 10px;
+}
+
+a {
+    display: inline-block;
+    padding: 10px 20px;
+    text-align: center;
+    background-color: white;
+    color: rgb(0, 0, 0);
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+a:hover {
+  background-color: rgb(249, 115, 22);
+  color: white;
+}
+
+.first{background-image: url(Assests/Asus_ROG_phone_9_Pro.jpg);}
+
+.second{
+    background-image: url(Assests/Redmagic_10S_Pro.jpg); 
+    border: 2px solid rgb(249, 115, 22);
+}
+
+.third{background-image: url(Assests/Black_Shark_4_Pro.jpg);}
